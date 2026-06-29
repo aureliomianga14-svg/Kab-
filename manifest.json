@@ -1,0 +1,94 @@
+{
+  "name": "Kabucado - Assistente Financeiro para Angola",
+  "short_name": "Kabucado",
+  "description": "O teu assistente financeiro inteligente feito para Angola. Controla teu orçamento e aprende a poupar.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#6C63FF",
+  "background_color": "#F4F2FF",
+  "lang": "pt-AO",
+  "dir": "ltr",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><defs><linearGradient id='grad' x1='0%' y1='0%' x2='100%' y2='100%'><stop offset='0%' style='stop-color:%236C63FF;stop-opacity:1' /><stop offset='100%' style='stop-color:%239B8FF7;stop-opacity:1' /></linearGradient></defs><rect fill='url(%23grad)' width='192' height='192' rx='30'/><text x='96' y='130' font-size='110' font-weight='800' text-anchor='middle' fill='white' font-family='Plus Jakarta Sans, system-ui'>K</text></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><defs><linearGradient id='grad' x1='0%' y1='0%' x2='100%' y2='100%'><stop offset='0%' style='stop-color:%236C63FF;stop-opacity:1' /><stop offset='100%' style='stop-color:%239B8FF7;stop-opacity:1' /></linearGradient></defs><rect fill='url(%23grad)' width='512' height='512' rx='80'/><text x='256' y='350' font-size='280' font-weight='800' text-anchor='middle' fill='white' font-family='Plus Jakarta Sans, system-ui'>K</text></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><defs><linearGradient id='grad' x1='0%' y1='0%' x2='100%' y2='100%'><stop offset='0%' style='stop-color:%236C63FF;stop-opacity:1' /><stop offset='100%' style='stop-color:%239B8FF7;stop-opacity:1' /></linearGradient></defs><rect fill='url(%23grad)' width='192' height='192' rx='30'/><text x='96' y='130' font-size='110' font-weight='800' text-anchor='middle' fill='white' font-family='Plus Jakarta Sans, system-ui'>K</text></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ],
+  "categories": ["finance", "productivity"],
+  "screenshots": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 540 720'><rect fill='%23F4F2FF' width='540' height='720'/><defs><linearGradient id='grad' x1='0%' y1='0%' x2='100%' y2='60%'><stop offset='0%' style='stop-color:%236C63FF' /><stop offset='100%' style='stop-color:%239B8FF7' /></linearGradient></defs><rect fill='url(%23grad)' width='540' height='220'/><text x='270' y='100' font-size='52' font-weight='800' text-anchor='middle' fill='white'>Kabucado</text><text x='270' y='150' font-size='20' text-anchor='middle' fill='%23fff' opacity='0.8'>Educação Financeira</text></svg>",
+      "sizes": "540x720",
+      "type": "image/svg+xml",
+      "form_factor": "narrow"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Nova Transação",
+      "short_name": "Transação",
+      "description": "Registar uma nova transação financeira",
+      "url": "/?tab=registar",
+      "icons": [
+        {
+          "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'><defs><linearGradient id='g1' x1='0%' y1='0%' x2='100%' y2='100%'><stop offset='0%' style='stop-color:%236C63FF' /><stop offset='100%' style='stop-color:%239B8FF7' /></linearGradient></defs><rect fill='url(%23g1)' width='96' height='96' rx='16'/><text x='48' y='60' font-size='50' text-anchor='middle' fill='white' font-weight='bold'>+</text></svg>",
+          "sizes": "96x96",
+          "type": "image/svg+xml"
+        }
+      ]
+    },
+    {
+      "name": "Ver Saldo",
+      "short_name": "Saldo",
+      "description": "Consultar saldo e movimentos",
+      "url": "/?tab=kabu",
+      "icons": [
+        {
+          "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'><defs><linearGradient id='g2' x1='0%' y1='0%' x2='100%' y2='100%'><stop offset='0%' style='stop-color:%236C63FF' /><stop offset='100%' style='stop-color:%239B8FF7' /></linearGradient></defs><rect fill='url(%23g2)' width='96' height='96' rx='16'/><text x='48' y='60' font-size='48' text-anchor='middle' fill='white'>💰</text></svg>",
+          "sizes": "96x96",
+          "type": "image/svg+xml"
+        }
+      ]
+    },
+    {
+      "name": "Chat com Kabú",
+      "short_name": "Chat",
+      "description": "Conversar com teu assistente financeiro",
+      "url": "/?tab=kabu&action=chat",
+      "icons": [
+        {
+          "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'><defs><linearGradient id='g3' x1='0%' y1='0%' x2='100%' y2='100%'><stop offset='0%' style='stop-color:%236C63FF' /><stop offset='100%' style='stop-color:%239B8FF7' /></linearGradient></defs><rect fill='url(%23g3)' width='96' height='96' rx='16'/><text x='48' y='60' font-size='48' text-anchor='middle' fill='white'>💬</text></svg>",
+          "sizes": "96x96",
+          "type": "image/svg+xml"
+        }
+      ]
+    }
+  ],
+  "share_target": {
+    "action": "/share",
+    "method": "POST",
+    "enctype": "application/x-www-form-urlencoded",
+    "params": {
+      "title": "title",
+      "text": "text",
+      "url": "url"
+    }
+  },
+  "prefer_related_applications": false
+}
